@@ -613,6 +613,53 @@
 
         .about p:last-child { margin-bottom: 0; }
 
+        /* ── CONTACT SECTION ── */
+        .contact {
+            padding: 4rem 2rem 5rem;
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .contact-inner { max-width: 900px; margin: 0 auto; }
+
+        .contact-lead {
+            max-width: 680px;
+            color: var(--ink-light);
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-email {
+            display: inline-block;
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--parchment);
+            background: var(--burgundy);
+            padding: 0.7rem 1.3rem;
+            border-radius: 3px;
+            text-decoration: none;
+            margin-bottom: 3rem;
+        }
+
+        .contact-email:hover { opacity: 0.9; }
+
+        .contact-sub {
+            font-family: 'EB Garamond', serif;
+            font-size: 1.5rem;
+            font-weight: 500;
+            color: var(--ink);
+            margin-bottom: 0.75rem;
+        }
+
+        .contact-note {
+            max-width: 680px;
+            font-size: 1rem;
+            color: var(--muted);
+            line-height: 1.7;
+            margin-top: 2rem;
+        }
+
         /* ── FOOTER ── */
         footer {
             background: var(--ink);
@@ -683,6 +730,7 @@
             <a href="papers/index.html">Papers</a>
             <a href="#principles">Principles</a>
             <a href="#about">About</a>
+            <a href="#contact">Contact</a>
         </nav>
     </div>
 </header>
@@ -854,6 +902,45 @@
     </div>
 </section>
 
+<!-- ── CONTACT ── -->
+<section class="contact" id="contact">
+    <div class="contact-inner">
+        <p class="section-heading">Contact</p>
+        <p class="contact-lead">
+            Questions, tips, media requests, collaborations or corrections: write to us.
+            If we got something wrong, tell us. We'll check it, fix it and say so.
+        </p>
+        <a class="contact-email" href="mailto:contact@dominionloyalist.ca">contact@dominionloyalist.ca</a>
+
+        <h2 class="contact-sub">Work with us</h2>
+        <p class="contact-lead">
+            The research behind our videos doesn't stop at the screen. We take on a limited
+            amount of outside work on Canadian policy, history and governance.
+        </p>
+        <div class="principles-grid">
+            <div class="principle">
+                <p class="principle-heading">Commissioned Research</p>
+                <p>Briefing papers and policy analysis on defence, infrastructure,
+                the Crown and governance. Built from public sources and fully referenced.</p>
+            </div>
+            <div class="principle">
+                <p class="principle-heading">Explainer Videos</p>
+                <p>Animated explainers in our house style, for organizations that need a
+                complicated issue made clear to the public in ten minutes or less.</p>
+            </div>
+            <div class="principle">
+                <p class="principle-heading">Speaking</p>
+                <p>Talks for Legion branches, associations, conferences and community
+                groups on Canadian history, the Crown and the policy questions we cover.</p>
+            </div>
+        </div>
+        <p class="contact-note">
+            We don't take work from political parties or campaigns, and we don't lobby.
+            Our views stay our own.
+        </p>
+    </div>
+</section>
+
 <!-- ── FOOTER ── -->
 <footer>
     <div class="footer-inner">
@@ -861,6 +948,8 @@
             Dominion Loyalist
             <span class="footer-divider">&mdash;</span>
             <a href="https://dominionloyalist.ca">dominionloyalist.ca</a>
+            <span class="footer-divider">&middot;</span>
+            <a href="mailto:contact@dominionloyalist.ca">contact@dominionloyalist.ca</a>
         </p>
         <p style="margin-top:0.4rem;">Published in the Dominion of Canada</p>
     </div>
