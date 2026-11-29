@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dominion Loyalist — A Loyalist Politics for Canada</title>
-    <meta name="description" content="A Burkean political project for Canada — in defence of the Crown, Parliament, and the Westminster constitutional tradition, and in search of a politics between the Conservative and Liberal parties.">
+    <title>Dominion Loyalist: Canadian History, Identity and Governance</title>
+    <meta name="description" content="Animated videos and essays on Canadian history, identity and governance: how the country was built, what went wrong, and how to fix it. Every video comes with a sourced companion essay.">
     <link rel="icon" type="image/svg+xml" href="public/dominion-loyalist-shield.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -717,6 +717,37 @@
         .media-more { text-align: center; margin-top: 2.5rem; font-family: 'Inter', sans-serif; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; }
         .media-more a { color: var(--burgundy); text-decoration: none; border-bottom: 1px solid var(--border); padding-bottom: 2px; }
         .media-more a:hover { border-color: var(--burgundy); }
+        /* ── LAYOUT REFRESH (2026-11) ── */
+        .hero-actions { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 2rem; }
+        .btn-lg { padding: 0.75rem 1.3rem; font-size: 0.85rem; }
+        .media { padding-top: 3.5rem; }
+        .media-grid .video-card.featured { grid-column: 1 / -1; flex-direction: row; }
+        .video-card.featured .video-frame { flex: 0 0 62%; }
+        .video-card.featured .video-body { padding: 2rem 2.25rem; justify-content: center; }
+        .video-card.featured .paper-title { font-size: 1.75rem; line-height: 1.25; }
+        .video-card.featured .paper-abstract { font-size: 1.1rem; flex: 0 0 auto; }
+        .video-new { color: var(--burgundy); }
+        .video-card.is-extra { display: none; }
+        .media-grid.show-all .video-card.is-extra { display: flex; }
+        .media-toggle-wrap { text-align: center; margin-top: 2.25rem; }
+        .media-toggle-wrap .btn { cursor: pointer; font-family: 'Inter', sans-serif; }
+        .media-more { margin-top: 1.5rem !important; }
+        .about { padding: 4rem 2rem 4.5rem; }
+        .about .principles-inner { max-width: 900px; margin: 3.5rem auto 0; }
+        .principle p { font-size: 0.98rem; }
+        footer .footer-social { margin-top: 0.4rem; }
+        @media (max-width: 900px) {
+            .media-grid .video-card.featured { flex-direction: column; }
+            .video-card.featured .video-frame { flex: none; }
+            .video-card.featured .video-body { padding: 1.25rem 1.5rem 1.5rem; }
+            .video-card.featured .paper-title { font-size: 1.35rem; }
+        }
+        @media (max-width: 720px) {
+            .header-inner { flex-direction: column; align-items: center; gap: 0.6rem; padding: 1rem 0 0.9rem; }
+            nav { flex-wrap: wrap; justify-content: center; gap: 0.4rem 1.5rem; }
+            nav a { padding: 0.35rem 0; }
+            .hero-actions { justify-content: center; }
+        }
     </style>
 </head>
 <body>
@@ -726,9 +757,8 @@
     <div class="header-inner">
         <a href="/" class="site-title">Dominion <span>Loyalist</span></a>
         <nav>
-            <a href="#media">Media</a>
-            <a href="papers/index.html">Papers</a>
-            <a href="#principles">Principles</a>
+            <a href="#media">Videos</a>
+            <a href="papers/index.html">Essays</a>
             <a href="#about">About</a>
             <a href="#contact">Contact</a>
         </nav>
@@ -739,14 +769,17 @@
 <section class="hero">
     <div class="hero-inner">
         <div class="hero-text">
-            <p class="hero-eyebrow">A Renewal of the Loyalist Tradition</p>
-            <h1>On the <em>Constitution</em><br>of the Dominion</h1>
+            <p class="hero-eyebrow">Canadian history, identity and governance</p>
+            <h1>Know the history.<br><em>Fix</em> the country.</h1>
             <p class="hero-body">
-                Dominion Loyalist is a project to recover and renew the constitutional
-                inheritance of Canada — its Crown, its Parliament, and the British North
-                American tradition that predates the ideological parties of the present age.
-                We hold that this inheritance is not merely historical, but politically urgent.
+                Animated videos and essays on how Canada was built, what went wrong,
+                and what we can actually do about it. Real history, real numbers,
+                real solutions. Steak, not sizzle.
             </p>
+            <div class="hero-actions">
+                <a class="btn btn-primary btn-lg" href="https://www.youtube.com/@DominionLoyalist?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Subscribe on YouTube</a>
+                <a class="btn btn-secondary btn-lg" href="https://www.facebook.com/DominionLoyalist" target="_blank" rel="noopener noreferrer">Follow on Facebook</a>
+            </div>
         </div>
         <div class="hero-shield">
             <svg class="hero-arms" viewBox="0 0 320 300" role="img" aria-label="Dominion Loyalist arms: a gold crown between two red maple leaves above a gold three-masted ship on sea-blue waves, over a ribbon reading Dominion Loyalist">
@@ -803,102 +836,73 @@
     </div>
 </section>
 
-<div class="ornamental-divider" aria-hidden="true">&#10022; &nbsp; &#10022; &nbsp; &#10022;</div>
 
 <!-- ── MEDIA ── -->
 <section class="media" id="media">
     <div class="media-inner">
-        <p class="section-heading">Media</p>
+        <p class="section-heading">Videos</p>
         <p class="media-intro">Animated videos on Canadian history, identity and governance. Each one has a written companion essay with its sources.</p>
         <div class="media-grid" id="media-list"></div>
-        <p class="media-more"><a href="papers/index.html">All papers &amp; essays &rarr;</a></p>
-    </div>
-</section>
-
-<!-- ── PRINCIPLES ── -->
-<section class="principles" id="principles">
-    <div class="principles-inner">
-        <p class="section-heading">Principles</p>
-        <div class="principles-grid">
-            <div class="principle">
-                <p class="principle-heading">The Crown</p>
-                <p>Constitutional monarchy is not ornamental. The Crown is the
-                source of executive authority, the guarantor of parliamentary
-                sovereignty, and the surest bulwark against elected despotism.</p>
-            </div>
-            <div class="principle">
-                <p class="principle-heading">Parliament</p>
-                <p>The House of Commons derives its authority from the people and
-                must remain supreme over both the executive and the judiciary.
-                Responsible government — the confidence convention — is the
-                animating principle of our democracy.</p>
-            </div>
-            <div class="principle">
-                <p class="principle-heading">The Common Law</p>
-                <p>Canada's constitution is not only what is written. The unwritten
-                principles — parliamentary privilege, the rule of law, constitutional
-                conventions — are as binding as any statute, and as worthy of defence.</p>
-            </div>
-            <div class="principle">
-                <p class="principle-heading">Confederation</p>
-                <p>The Confederation bargain of 1867 recognized the diversity of the
-                Dominion. Provincial autonomy is not an obstacle to national unity
-                but its precondition.</p>
-            </div>
-            <div class="principle">
-                <p class="principle-heading">Continuity</p>
-                <p>Reform, where it is necessary, proceeds through the precedents of
-                the constitutional order — not against them. We are suspicious of
-                revolutionary change and of ideological systems imported from abroad.</p>
-            </div>
-            <div class="principle">
-                <p class="principle-heading">Disposition, Not Doctrine</p>
-                <p>We take our bearings from Burke, not from a programme. Ours is a
-                disposition — sceptical of abstraction, attentive to circumstance,
-                patient with what has proven durable — not an ideology to be applied
-                uniformly. We judge a policy by whether it fits the inherited
-                constitution and the temper of the people, not by its conformity to
-                an imported creed of the left or the right.</p>
-            </div>
-        </div>
+        <p class="media-toggle-wrap"><button type="button" class="btn btn-secondary" id="media-toggle" hidden></button></p>
+        <p class="media-more"><a href="papers/index.html">All essays &rarr;</a> &nbsp;&middot;&nbsp; <a href="https://www.youtube.com/@DominionLoyalist" target="_blank" rel="noopener noreferrer">YouTube channel &rarr;</a></p>
     </div>
 </section>
 
 <!-- ── ABOUT ── -->
 <section class="about" id="about">
     <div class="about-inner">
-        <h2>About this Project</h2>
+        <h2>About</h2>
         <p>
-            Dominion Loyalist publishes original scholarship on the constitutional
-            foundations of Canada — the nature of the Crown, the powers of Parliament,
-            the role of vice-regal prerogative, and the inheritance of the common law
-            and Westminster tradition.
+            Dominion Loyalist makes animated videos and written essays on Canadian
+            history, identity and governance. Every video has a companion essay with
+            its sources, so you can check our work.
         </p>
         <p>
-            The papers collected here are offered in the conviction that the Canadian
-            constitution is not a mere statute but a living inheritance — one that
-            demands careful study and vigorous defence. But this project is more than
-            an archive. It is the beginning of a political argument: that Canada
-            deserves a politics rooted in its own tradition, distinct from the
-            ideological imports that presently dominate both the Conservative and
-            Liberal parties.
+            Our outlook is Burkean: a disposition, not a doctrine. We ask what the
+            inherited constitution and the experience of the country actually require,
+            not what an imported ideology of the left or the right prescribes. That
+            means change, made carefully, in continuity with what came before.
         </p>
         <p>
-            Ours is a Burkean conservatism: a disposition rather than a doctrine.
-            We do not begin from first principles or five-point programmes, and we
-            do not mistake ideology — of the left or of the right — for
-            statesmanship. We ask, in each case, what the inherited constitution
-            and the prudence of experience actually require, not what an imported
-            system prescribes. This is not a call to stand still; it is a call to
-            change carefully, in continuity with what came before.
+            The loyalist tradition, High Tory, constitutionalist and sceptical of
+            American influence, has had little voice in Canadian public life since the
+            old Progressive Conservative party disappeared. We intend to make its case.
         </p>
-        <p>
-            The loyalist tradition — High Tory, constitutionalist, sceptical of
-            American influence — has not had a serious political home since the old
-            Progressive Conservative party was absorbed into something else entirely.
-            Dominion Loyalist intends to change that: not merely as an archive of
-            ideas, but, in time, as the seed of one.
-        </p>
+    </div>
+    <div class="principles-inner" id="principles">
+        <p class="section-heading">Principles</p>
+        <div class="principles-grid">
+            <div class="principle">
+                <p class="principle-heading">The Crown</p>
+                <p>Constitutional monarchy is not ornamental. The Crown is the source of
+                executive authority and the surest bulwark against elected despotism.</p>
+            </div>
+            <div class="principle">
+                <p class="principle-heading">Parliament</p>
+                <p>The Commons answers to the people and must stay supreme over the
+                executive and the courts. Responsible government is the heart of our democracy.</p>
+            </div>
+            <div class="principle">
+                <p class="principle-heading">The Common Law</p>
+                <p>The constitution is more than what is written. Its conventions and
+                unwritten principles bind as surely as any statute.</p>
+            </div>
+            <div class="principle">
+                <p class="principle-heading">Confederation</p>
+                <p>The 1867 bargain recognized a diverse Dominion. Provincial autonomy is
+                not an obstacle to national unity but its precondition.</p>
+            </div>
+            <div class="principle">
+                <p class="principle-heading">Continuity</p>
+                <p>Reform proceeds through the precedents of the constitutional order,
+                not against them.</p>
+            </div>
+            <div class="principle">
+                <p class="principle-heading">Disposition, Not Doctrine</p>
+                <p>We judge a policy by whether it fits the inherited constitution and the
+                temper of the people, not by an imported creed of the left or the right.</p>
+            </div>
+        </div>
     </div>
 </section>
 
@@ -950,6 +954,11 @@
             <a href="https://dominionloyalist.ca">dominionloyalist.ca</a>
             <span class="footer-divider">&middot;</span>
             <a href="mailto:contact@dominionloyalist.ca">contact@dominionloyalist.ca</a>
+        </p>
+        <p class="footer-social">
+            <a href="https://www.youtube.com/@DominionLoyalist" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <span class="footer-divider">&middot;</span>
+            <a href="https://www.facebook.com/DominionLoyalist" target="_blank" rel="noopener noreferrer">Facebook</a>
         </p>
         <p style="margin-top:0.4rem;">Published in the Dominion of Canada</p>
     </div>
@@ -1053,8 +1062,9 @@
     function renderVideos() {
         const list = document.getElementById('media-list');
         if (!list) return;
-        list.innerHTML = videos.map(v => `
-            <article class="video-card">
+        const SHOWN = 7; /* newest video featured, then a grid of six; the rest sit behind "Show all" */
+        list.innerHTML = videos.map((v, i) => `
+            <article class="video-card${i === 0 ? ' featured' : ''}${i >= SHOWN ? ' is-extra' : ''}">
                 <div class="video-frame" data-id="${v.id}">
                     <button type="button" aria-label="Play: ${v.title}">
                         <img src="public/media/${v.id}.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${v.id}/hqdefault.jpg'">
@@ -1063,7 +1073,7 @@
                     </button>
                 </div>
                 <div class="video-body">
-                    <p class="paper-tag">Video &middot; ${v.tag}</p>
+                    <p class="paper-tag">${i === 0 ? '<span class="video-new">Latest</span> &middot; ' : ''}Video &middot; ${v.tag}</p>
                     <p class="paper-title">${v.title}</p>
                     <p class="paper-abstract">${v.summary}</p>
                     <div class="video-links">
@@ -1072,6 +1082,16 @@
                     </div>
                 </div>
             </article>`).join('');
+        const toggle = document.getElementById('media-toggle');
+        if (toggle && videos.length > SHOWN) {
+            toggle.hidden = false;
+            toggle.textContent = `Show all ${videos.length} videos`;
+            toggle.addEventListener('click', () => {
+                const open = list.classList.toggle('show-all');
+                toggle.textContent = open ? 'Show fewer' : `Show all ${videos.length} videos`;
+                if (!open) document.getElementById('media').scrollIntoView();
+            });
+        }
         list.querySelectorAll('.video-frame button').forEach(btn => {
             btn.addEventListener('click', () => {
                 const frame = btn.parentElement, id = frame.dataset.id;
